@@ -1,0 +1,34 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# AutoGluon generated models
+notebooks/AutogluonModels/
+
+# macOS
+.DS_Store
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+playground-series-s6e1/test.csv
+ playground-series-s6e1/train.csv
+
+report.pdf
+results/autogluon_leaderboard.csv
+results/before_after_tuning.csv
+results/figures/01_target_and_correlation.png
+results/figures/02_numeric_vs_target.png
+results/figures/03_categorical_vs_target.png
+results/figures/04_search_results.png
+results/figures/05_before_after_tuning.png
+results/figures/06_holdout_comparison.png
+results/holdout_results.csv
+results/search_results.csv
+results/submission_autogluon.csv
+results/submission_sklearn.csv
